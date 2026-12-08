@@ -1,2 +1,2 @@
 # Ubuntu-command-quiz
-An Ubuntu-based quiz game where players answer questions by typing the correct Linux commands, building practical knowledge of operating systems.
+This project is an interactive, game-style quiz built around operating systems, using Ubuntu, a popular Linux distribution. Instead of picking from multiple-choice answers, players respond to each question by typing the correct Linux command. This hands-on approach helps learners practise real commands, understand what each one does, and build a stronger grasp of how an operating system works.
