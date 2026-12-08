@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="stylesheet" href="ors.css">
+    <title>ORS216D Command Quest</title>
+    
+</head>
+
+<body>
+    <div id="bg"></div>
+    <div id="veil"></div>
+    <div id="sym"></div>
+    <header><span class="dots"><i></i><i></i><i></i></span>
+        <h1><b>student@ors216d</b>:~/command-quest$ <span style="color:var(--mu)">game mode · beat each level to unlock
+                the next</span></h1>
+        <button class="chip" id="rk" onclick="openTr()">🐣 Newbie</button><button class="chip" id="xp"
+            onclick="openTr()">⚡ 0 XP</button><button class="chip" id="tr" onclick="openTr()">🏆 0</button>
+        <button class="chip" onclick="cfg('big')">A+ bigger</button><button class="chip" onclick="cfg('auto')"
+            title="Reads each question and answer aloud automatically">🔊 auto-read</button><button class="chip"
+            onclick="openVoice()">🎙 voice</button><button class="chip" onclick="shuf()">🔀 shuffle</button><button
+            class="chip" onclick="rst()">reset</button>
+    </header>
+    <div class="wrap">
+        <nav id="nav"></nav>
+        <main id="main"></main>
+    </div>
+    <div class="modal" id="modal" onclick="if(event.target==this)this.classList.remove('show')">
+        <div class="box" id="box"></div>
+    </div>
+    <script src="ors.js">
+       
+    </script>
+</body>
+
+</html>
